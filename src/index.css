@@ -1,0 +1,4 @@
+/* Main CSS file - tells the browser to use Tailwind styling throughout the app */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
